@@ -33,8 +33,8 @@ Las cifras salen del propio Android; no promete acelerar nada ni limpia la memor
 
 ## El candado, para quien instala sin querer
 
-Pensado para el celular de una persona mayor o de cualquiera que toque "Instalar" en un anuncio. En **Apps ->
-Apps congeladas** escribes una clave y, desde ahí, Play Store queda tapada por una pantalla que dice que no
+Pensado para el celular de una persona mayor o de cualquiera que toque "Instalar" en un anuncio. En **Ajustes ->
+Congelar apps** escribes una clave y, desde ahí, Play Store queda tapada por una pantalla que dice que no
 pasa nada.
 
 - **La clave vale una sola visita.** Al salir de la tienda, minimizarla o apagar la pantalla, se tapa otra vez.
@@ -60,7 +60,7 @@ En un Redmi Note 13 Pro con HyperOS 3.0.308, el 2026-12-25; el candado, en un Ga
 | Tiempo que la depuración queda abierta en una orden sencilla | 1,6 a 1,8 s |
 | El candado tapa la tienda al salir de ella, minimizarla o apagar la pantalla | 3 de 3 |
 | Lo que tarda el candado en volver tras poner el PIN | Menos de 1 s; antes de la 0.9.9, 58 s |
-| Tamaño de la descarga | 23,8 MB |
+| Tamaño de la descarga | 23,9 MB |
 
 Los mAh son una estimación de Android: sirven para comparar apps entre sí, no como medida exacta.
 
@@ -84,9 +84,10 @@ Galaxy A27 con Android 16. En otros celulares no se ha probado. En el Galaxy no 
 1. Descarga `sereno.apk` de la [última versión](https://github.com/TheShimmyXD/Sereno/releases/latest)
    y ábrelo en el celular.
 2. Conéctate a un Wi-Fi y enciende las opciones de desarrollador.
-3. En Sereno, **Apps -> Sin PC -> Empezar**. Android muestra un código de seis cifras; escríbelo en la
+3. En Sereno, **Ajustes -> Conexión sin cable -> Empezar**. Android muestra un código de seis cifras; escríbelo en la
    notificación de Sereno. Con eso se da sus propios permisos.
-4. Si quieres, **Dejar todo listo** quita las apps de su lista y pone VLC para la música y los videos.
+4. Si quieres, quita las apps de su lista en **Apps -> Quitar o devolver**, y toca **Corregir** en Hoy para que
+   VLC abra la música y los videos.
 
 Android olvida ese vínculo si pasa siete días sin usarse. Sereno lo renueva cada tres, si hay Wi-Fi.
 
@@ -108,7 +109,7 @@ Al terminar, apaga la depuración USB.
 
 ### Actualizar
 
-En la app, al final de la pestaña Hoy, toca **Buscar actualización**. Sereno descarga la versión nueva,
+En la app, en la pestaña Hoy, toca **Buscar actualización**. Sereno descarga la versión nueva,
 comprueba que lleve la misma firma y Android pregunta antes de instalarla.
 
 Huella SHA-256 del certificado con que se firma cada versión:

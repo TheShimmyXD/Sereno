@@ -1,5 +1,14 @@
 # Cambios
 
+## 0.10.0 (2026-12-26)
+
+- Hoy dice qué se movió de su sitio (inicio automático, música y videos, opciones de desarrollador) y lo arregla con un botón en el mismo renglón.
+- Cada cosa está en un solo lugar: la lista negra, los permisos y los cambios, en Apps; la conexión, el candado y el diagnóstico, en la pestaña nueva Ajustes.
+- Si hace falta emparejar, Hoy lo pregunta y empieza ahí mismo.
+- Un punto dorado en la pestaña donde hay algo por arreglar.
+- Textos y botones se acomodan a la letra grande, y el lector de pantalla dice el estado de cada renglón.
+- Corregido: el aviso de que HyperOS se actualizó salía titulado "Versión".
+
 ## 0.9.9 (2026-12-26)
 
 - Apps congeladas: con una clave, se quedan solo las apps de hoy y Play Store queda tapada, sin Wi-Fi ni PC.
